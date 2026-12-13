@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "waferID": "LOT_84_W3",
+    "lotID": "LOT_84",
+    "processID": "CLEAN_04",
+    "lotSequence": 2,
+    "notchPosition": "Bottom",
+    "totalDefects": 12
+  },
+  "defectList": [
+    {
+      "defectID": "D00000",
+      "x": -46.57,
+      "y": 46.79
+    },
+    {
+      "defectID": "D00001",
+      "x": -49.36,
+      "y": 30.99
+    },
+    {
+      "defectID": "D00002",
+      "x": -16.18,
+      "y": 41.83
+    },
+    {
+      "defectID": "D00003",
+      "x": -73.04,
+      "y": 94.8
+    },
+    {
+      "defectID": "D00004",
+      "x": 14.12,
+      "y": 32.67
+    },
+    {
+      "defectID": "D00005",
+      "x": 97.08,
+      "y": -99.02
+    },
+    {
+      "defectID": "D00006",
+      "x": -31.38,
+      "y": 71.14
+    },
+    {
+      "defectID": "D00007",
+      "x": 95.64,
+      "y": 10.71
+    },
+    {
+      "defectID": "D00008",
+      "x": 73.62,
+      "y": -28.77
+    },
+    {
+      "defectID": "D00009",
+      "x": 41.89,
+      "y": -16.15
+    },
+    {
+      "defectID": "D00010",
+      "x": -5.21,
+      "y": 108.6
+    },
+    {
+      "defectID": "D00011",
+      "x": 60.97,
+      "y": -46.06
+    }
+  ]
+}
